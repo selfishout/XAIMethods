@@ -1,0 +1,4 @@
+# Ignore CIFAR-100 data
+/data/
+/__pycache__/
+/outputs/
